@@ -1,0 +1,10 @@
+[project]
+name = "repo-launch-kit"
+version = "0.1.0"
+description = "一键生成发布友好的仓库骨架。"
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+
+[project.scripts]
+repo-launch-kit = "repo_launch_kit.cli:main"
